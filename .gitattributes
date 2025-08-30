@@ -1,0 +1,62 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# TypeScript files
+*.ts text
+*.tsx text
+
+# JavaScript files
+*.js text
+*.jsx text
+
+# CSS files
+*.css text
+*.scss text
+*.sass text
+
+# HTML files
+*.html text
+
+# JSON files
+*.json text
+
+# Markdown files
+*.md text
+
+# Config files
+*.config.js text
+*.config.ts text
+vite.config.ts text
+
+# Package files
+package.json text
+package-lock.json text
+
+# Git files
+.gitignore text
+.gitattributes text
+
+# Documentation
+README.md text
+LICENSE text
+
+# Binary files (should not be modified)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg text
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+
+# Archives
+*.zip binary
+*.tar.gz binary
+*.rar binary
+
+# OS generated files
+.DS_Store binary
+Thumbs.db binary
